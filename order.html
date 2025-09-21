@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Now - Bloom & Bliss</title>
+  <link rel="stylesheet" href="style.css"> <!-- ✅ relative path -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffcce5; /* 🎀 Baby pink background */
+      color: #333;
+    }
+
+    header {
+      background-color: rgba(248, 209, 220, 0.9);
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: bold;
+      color: #444;
+    }
+
+    nav a:hover {
+      color: #e91e63;
+    }
+
+    section {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 10px;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: bold;
+      text-align: left;
+    }
+
+    input, select, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    button {
+      background-color: #e91e63;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+    }
+
+    button:hover {
+      background-color: #d81b60;
+    }
+
+    footer {
+      background-color: rgba(248, 209, 220, 0.9);
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Order Flowers</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="flowers.html">Flowers</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="order.html">Order Now</a>
+</nav>
+
+<section>
+  <form id="orderForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    
+    <label for="flower">Select Flower:</label>
+    <select id="flower" name="flower">
+      <option>Roses</option>
+      <option>Lilies</option>
+      <option>Orchids</option>
+      <option>Sunflowers</option>
+    </select>
+    
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" name="quantity" min="1" required>
+    
+    <button type="submit">Place Order</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Bloom & Bliss | Designed with ❤</p>
+</footer>
+
+<script>
+  document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const name = document.getElementById("name").value;
+    const flower = document.getElementById("flower").value;
+    const qty = document.getElementById("quantity").value;
+    alert(`Thank you, ${name}! Your order for ${qty} ${flower}(s) has been placed.`);
+  });
+</script>
+
+</body>
+</html>

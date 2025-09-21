@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Bloom & Bliss</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #ffcce5; /* 🎀 baby pink background */
+      color: #4b3a2f;
+      margin: 0;
+      padding: 0;
+    }
+    nav {
+      background-color: #f7e7e1;
+      padding: 15px 30px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(75,58,47,0.1);
+    }
+    nav a {
+      color: #7d5a4f;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover,
+    nav a.active {
+      color: #c27a6c;
+      border-bottom: 2px solid #c27a6c;
+      padding-bottom: 2px;
+    }
+    header {
+      font-family: 'Merriweather', serif;
+      text-align: center;
+      font-size: 3rem;
+      margin: 50px 20px 20px 20px;
+      color: #7d5a4f;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto 60px auto;
+      display: flex;
+      gap: 40px;
+      padding: 0 20px;
+      flex-wrap: wrap;
+    }
+    .content {
+      flex: 1 1 400px;
+    }
+    .content h2 {
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #a6785a;
+    }
+    .content p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: #5b4a3f;
+    }
+    .image-container {
+      flex: 1 1 350px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(165, 129, 97, 0.3);
+    }
+    .image-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    footer {
+      background-color: #f7e7e1;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 1rem;
+      color: #7d5a4f;
+      box-shadow: 0 -2px 4px rgba(75,58,47,0.1);
+    }
+    @media (max-width: 700px) {
+      main {
+        flex-direction: column;
+        align-items: center;
+      }
+      .content, .image-container {
+        flex: 1 1 100%;
+      }
+      header {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="flowers.html">Flowers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="order.html">Order Now</a>
+  </nav>
+
+  <header>About Us</header>
+
+  <main>
+    <section class="content">
+      <h2>Our Story</h2>
+      <p>
+        Bloom & Bliss was founded to spread happiness through flowers. From birthdays to weddings, we craft arrangements that speak the language of love. Our passion is turning your special moments into unforgettable memories with beautiful blooms.
+      </p>
+    </section>
+    <section class="image-container">
+      <img src="C:\Users\Dell\OneDrive\New folder (2)\GE.html\flower-shop.jpg.png" alt="Flower boutique interior" />
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Bloom & Bliss | Designed with <span style="color: #c27a6c;">&#10084;</span>
+  </footer>
+</body>
+</html>
